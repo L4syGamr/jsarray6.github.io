@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Ejercicio 6 - Posición del mayor</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body><h1>Ejercicio 6 - Posición del mayor valor</h1><main>
+<h3>Array [15,8,23,42,7,99,14,33,50,61]</h3>
+<button type="send" onclick="Myfunction()">Enviar </button>
+<div class="output" id="resultado"></div></main>
+<script>
+const arr=[15,8,23,42,7,99,14,33,50,61];
+let mayor=arr[0],posicion=0;
+function Myfunction (){
+for(let i=1;i<arr.length;i++){if(arr[i]>mayor){mayor=arr[i];posicion=i;}}
+document.getElementById("resultado").textContent=`El mayor valor es ${mayor}, en la posición (índice) ${posicion}`;
+}
+</script></body></html>
